@@ -1,12 +1,17 @@
 {
   "name": "linxi",
-  "version": "1.0.0",
+  "displayName": "Linxi",
+  "version": "1.0.1",
   "description": "Work in your Linxi account from Claude: build websites, organize contacts, and draft emails, campaigns, forms and events. Nothing sends or publishes without you.",
   "author": {
     "name": "Linxi",
     "url": "https://linxi.app"
   },
   "homepage": "https://linxi.app/features/connect-your-ai",
+  "documentationUrl": "https://linxi.app/features/connect-your-ai",
+  "supportUrl": "https://linxi.app/support",
+  "privacyPolicyUrl": "https://linxi.app/privacy",
+  "termsOfServiceUrl": "https://linxi.app/terms",
   "repository": "https://github.com/Linxi-App/claude-plugin",
   "license": "MIT",
   "keywords": [
@@ -19,6 +24,5 @@
     "events",
     "small business"
   ],
-  "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://linxi.app/privacy"
+  "icon": ".claude-plugin/icon.png"
 }
