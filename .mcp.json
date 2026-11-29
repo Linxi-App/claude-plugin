@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linxi": {
+      "type": "http",
+      "url": "https://linxi.app/mcp"
+    }
+  }
+}

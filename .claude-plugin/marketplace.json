@@ -1,0 +1,15 @@
+{
+  "name": "linxi",
+  "description": "The official Linxi plugin: work in your Linxi account from Claude.",
+  "owner": {
+    "name": "Linxi",
+    "url": "https://linxi.app"
+  },
+  "plugins": [
+    {
+      "name": "linxi",
+      "source": "./",
+      "description": "Work in your Linxi account from Claude: websites, contacts, campaigns, forms and events, as drafts you approve."
+    }
+  ]
+}
