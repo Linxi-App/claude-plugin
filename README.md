@@ -42,6 +42,7 @@ MIT -- see [LICENSE](LICENSE).
 
 ## Changes
 
+- **1.0.5:** No tool or field description uses the word "exact" any more (it described text found on a page or a value another tool returned, never the user's own words); the "asked" field stays removed for Claude.
 - **1.0.4:** The listing says plainly what stays a draft, what changes straight away (contacts, a website that is not live yet, the job tracker, saved artifacts, notes) and which accounts Claude can reach, instead of "everything is a draft".
 - **1.0.3:** The listing now says exactly what Claude can and cannot do, and the server matches it: no tool spends from your balance (resume tailoring and picture checks are not offered through Claude), the artifact tool is `save_artifact` because it saves privately, and website header, footer and brand changes say that a live site's change waits for Publish.
 - **1.0.2:** Notes and memory are only kept when you ask: the connector no longer tells Claude to leave a hand-off note when it finishes or to remember things on its own, and no tool asks Claude for your own words. Linxi's server dropped its "asked" field for connected AI apps.
