@@ -33,3 +33,7 @@ What Claude reads from your account is sent to Anthropic under their terms. Linx
 ## Licence
 
 MIT -- see [LICENSE](LICENSE).
+
+## Changes
+
+- **1.0.2:** Notes and memory are only kept when you ask: the connector no longer tells Claude to leave a hand-off note when it finishes or to remember things on its own, and no tool asks Claude for your own words. Linxi's server dropped its "asked" field for connected AI apps.
