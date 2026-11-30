@@ -4,12 +4,9 @@ Work in your [Linxi](https://linxi.app) account from Claude: build websites, org
 
 What Claude can and cannot do through it:
 
-- **It drafts; you send and publish.** Emails wait in Drafts, campaigns in the composer, events and pages unpublished, flows and forms switched off, meeting invites unsent. Claude has no tool that sends a message, publishes a page or takes a payment.
-- **Website changes:** a website that is not live yet is private to you; on a live website every change waits in its test site until you press Publish.
-- **Contacts:** tags, lists, names and details change right away, and every change is listed and can be undone (Account -> Connect your AI). Claude cannot delete a contact, change an email address or phone number, or touch an opt-out.
-- **Artifacts:** pages and small tools Claude saves for you are private until you choose to share them.
-- **Notes and memory:** kept in your account only when you ask Claude to remember something or pass a note to Linxi's assistant.
-- **No spending:** no tool uses your Linxi balance or AI credit.
+- **Stays a draft:** emails, campaigns, texts, events, posts, pages, flows, forms and meeting invites. Claude cannot send a message, publish a page or event, take a payment, or spend your balance; you do that in Linxi.
+- **Changes straight away:** contact tags, lists, names and details (every change is listed and can be undone; Claude cannot delete a contact, change an email address or phone number, or change an opt-out); edits to a website that is not live yet (on a live website, edits wait in its test site until you publish); entries in your job tracker; artifacts Claude saves for you (private until you share them); notes Claude keeps or forgets when you ask.
+- **Which accounts:** your own. If you manage linked accounts, Claude can switch to one you choose. Site administrators can let it draft the site's own pages, after confirming with their admin PIN and two-factor code.
 
 ## What's in it
 
@@ -45,5 +42,6 @@ MIT -- see [LICENSE](LICENSE).
 
 ## Changes
 
+- **1.0.4:** The listing says plainly what stays a draft, what changes straight away (contacts, a website that is not live yet, the job tracker, saved artifacts, notes) and which accounts Claude can reach, instead of "everything is a draft".
 - **1.0.3:** The listing now says exactly what Claude can and cannot do, and the server matches it: no tool spends from your balance (resume tailoring and picture checks are not offered through Claude), the artifact tool is `save_artifact` because it saves privately, and website header, footer and brand changes say that a live site's change waits for Publish.
 - **1.0.2:** Notes and memory are only kept when you ask: the connector no longer tells Claude to leave a hand-off note when it finishes or to remember things on its own, and no tool asks Claude for your own words. Linxi's server dropped its "asked" field for connected AI apps.
